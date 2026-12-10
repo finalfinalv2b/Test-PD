@@ -137,8 +137,8 @@ const partners = [
   },
   { 
     name: "CleanCradle", 
-    logo: "/client-logos/cleancradle.svg", 
-    className: "h-[12px] sm:h-[13.5px] md:h-[15px] w-auto object-contain" 
+    logo: "/client-logos/cleancradle.png", 
+    className: "h-[18px] sm:h-[20px] md:h-[24px] w-auto object-contain" 
   },
   { 
     name: "Reel Paper", 
@@ -159,6 +159,11 @@ const partners = [
     name: "Trashie", 
     logo: "/client-logos/trashie.svg", 
     className: "h-[16px] sm:h-[18px] md:h-[20px] w-auto object-contain" 
+  },
+  { 
+    name: "Yamamotoyama", 
+    logo: "/client-logos/yamamotoyama.png", 
+    className: "h-[34px] sm:h-[38px] md:h-[44px] w-auto object-contain" 
   }
 ];
 
